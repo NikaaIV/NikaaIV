@@ -13,4 +13,4 @@ I'm a self-taught developer and cybersecurity enthusiast focused on low-level pr
 - **Security and Exploitation:** Learning Binary Exploitation, Reverse Engineering and Malware Analysis on [pwn.college](https://pwn.college/hacker/259315).
 
 #### Tools tags
-`C` ; `Python` ; `Linux` ; `Bash` ; `Git` ; `Valgrind` .
+`C` ; `Assembly` ; `Python` ; `Linux` ; `Bash` ; `Git` ; `Valgrind` .
