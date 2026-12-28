@@ -9,8 +9,8 @@ I'm a self-taught developer and cybersecurity enthusiast focused on low-level pr
 
 #### What I'm currently working on
 - **Computer Science Fundamentals:** Completing Harvard's **CS50x** (C, Python, SQL, algorithms, and data structures).
-- **Systems & Low-Level:** Building C and Assembly projects with a focus on CTI and utilities. 
-- **Security and Exploitation:** Learning binary exploitation, Reverse engineering and malware analysis on [pwn.college](https://pwn.college/hacker/259315).
+- **Systems & Low-Level:** Building C and Assembly projects with a focus on CTI and Utilities. 
+- **Security and Exploitation:** Learning Binary Exploitation, Reverse Engineering and Malware Analysis on [pwn.college](https://pwn.college/hacker/259315).
 
 #### Tools tags
 `C` ; `Python` ; `Linux` ; `Bash` ; `Git` ; `Valgrind` .
